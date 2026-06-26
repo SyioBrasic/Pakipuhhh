@@ -1,0 +1,14 @@
+body{
+font-family: Arial;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:#111;
+color:white;
+margin:0;
+}
+.wrap{text-align:center}
+canvas{background:#000;border:2px solid #2ecc71;margin:10px}
+button{padding:10px 20px;font-size:16px}
+.score{margin-bottom:10px}
